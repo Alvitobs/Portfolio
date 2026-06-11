@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Alvito Bintang Safero - Professional Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        .glass-nav { background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); }
+        .modal-open { overflow: hidden; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased selection:bg-primary-100 selection:text-primary-900">
+
+    <nav class="fixed w-full z-40 glass-nav border-b border-gray-100 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 font-bold text-xl tracking-tight text-primary-900">
+                    MA<span class="text-primary-600">BS</span>.
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-primary-600 transition-colors text-sm font-medium">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-primary-600 transition-colors text-sm font-medium">Profile</a>
+                    <a href="#experience" class="text-gray-600 hover:text-primary-600 transition-colors text-sm font-medium">Experience</a>
+                    <a href="#achievements" class="text-gray-600 hover:text-primary-600 transition-colors text-sm font-medium">Certifications</a>
+                    <a href="#organization" class="text-gray-600 hover:text-primary-600 transition-colors text-sm font-medium">Organization</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-gray-900 focus:outline-none">
+                        <i data-lucide="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 pb-4 shadow-lg absolute w-full">
+            <a href="#home" class="block px-4 py-3 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary-600 border-b border-gray-50">Home</a>
+            <a href="#about" class="block px-4 py-3 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary-600 border-b border-gray-50">Profile</a>
+            <a href="#experience" class="block px-4 py-3 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary-600 border-b border-gray-50">Experience</a>
+            <a href="#achievements" class="block px-4 py-3 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary-600 border-b border-gray-50">Certifications & Awards</a>
+            <a href="#organization" class="block px-4 py-3 text-sm text-gray-600 hover:bg-gray-50 hover:text-primary-600">Organization</a>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 lg:pt-48 lg:pb-32 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto flex flex-col-reverse lg:flex-row items-center gap-12">
+        <div class="flex-1 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-50 text-primary-700 text-sm font-medium mb-6 border border-primary-100 shadow-sm">
+                <i data-lucide="rocket" class="w-4 h-4"></i>
+                Mechanical Engineering Graduate
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 leading-tight mb-6">
+                Muhammad Alvito <br/>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-600 to-blue-800">Bintang Safero</span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-8 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                Experienced in project coordination, technical analysis, and cross-functional teamwork. Passionate about sustainable technologies and precise execution in engineering projects.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <a href="#contact" class="inline-flex justify-center items-center gap-2 px-6 py-3 rounded-lg bg-primary-600 text-white font-medium hover:bg-primary-700 transition-colors shadow-lg shadow-primary-500/30 hover:-translate-y-0.5 duration-200">
+                    <i data-lucide="mail" class="w-4 h-4"></i> Get in Touch
+                </a>
+                <a href="#achievements" class="inline-flex justify-center items-center gap-2 px-6 py-3 rounded-lg bg-white text-gray-700 font-medium hover:bg-gray-50 border border-gray-200 transition-colors shadow-sm hover:-translate-y-0.5 duration-200">
+                    <i data-lucide="award" class="w-4 h-4"></i> View Portfolio
+                </a>
+            </div>
+        </div>
+        
+        <div class="flex-1 relative">
+            <div class="w-64 h-64 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full bg-gray-100 border-8 border-white shadow-2xl overflow-hidden mx-auto relative group">
+                <img src="image_da3f84.jpg" alt="Muhammad Alvito Bintang Safero" class="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-105">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-white border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <div class="lg:col-span-2">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-6 flex items-center gap-2">
+                        <i data-lucide="user" class="text-primary-600"></i> Professional Profile
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed mb-6 text-justify">
+                        A Mechanical Engineering graduate with a strong foundation in project coordination, technical analysis, and cross-functional teamwork. I am highly skilled in organizing workflows, interpreting complex data, and communicating findings clearly to engineers and stakeholders.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed mb-6 text-justify">
+                        I possess a strong ownership mindset accompanied by high integrity, dependability, and a fast-learning ability. With a keen interest in sustainable technologies, I am fully capable of supporting dynamic engineering projects through structured planning, adept problem-solving, and precise execution.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow" id="contact">
+                    <h3 class="text-xl font-bold text-gray-900 mb-6">Contact Information</h3>
+                    <ul class="space-y-5">
+                        <li class="flex items-center gap-4">
+                            <div class="bg-white p-2.5 rounded-lg shadow-sm text-primary-600 border border-gray-100">
+                                <i data-lucide="map-pin" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Location</p>
+                                <p class="text-sm font-medium text-gray-900">Bekasi, Indonesia</p>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="bg-white p-2.5 rounded-lg shadow-sm text-primary-600 border border-gray-100">
+                                <i data-lucide="mail" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Email</p>
+                                <a href="mailto:vito.bintang31@gmail.com" class="text-sm font-medium text-primary-600 hover:underline">vito.bintang31@gmail.com</a>
+                            </div>
+                        </li>
+                        <li class="flex items-center gap-4">
+                            <div class="bg-white p-2.5 rounded-lg shadow-sm text-primary-600 border border-gray-100">
+                                <i data-lucide="phone" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-gray-500 uppercase tracking-wider">Phone</p>
+                                <a href="tel:+6281217970427" class="text-sm font-medium text-gray-900 hover:text-primary-600">+62 812 17970427</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12 text-center flex items-center justify-center gap-2">
+                <i data-lucide="briefcase" class="text-primary-600"></i> Work Experience
+            </h2>
+            
+            <div class="relative border-l-2 border-primary-200 ml-3 md:ml-6">
+                
+                <div class="mb-12 ml-8 relative group">
+                    <span class="absolute flex items-center justify-center w-8 h-8 bg-white rounded-full -left-12 ring-4 ring-primary-50 group-hover:ring-primary-100 transition-all border border-primary-200">
+                        <i data-lucide="shield-alert" class="w-4 h-4 text-primary-600"></i>
+                    </span>
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-4 gap-2">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Risk Management (Intern)</h3>
+                                <p class="text-primary-700 font-semibold">PT PERTAMINA (PERSERO)</p>
+                            </div>
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-green-100 text-green-800 whitespace-nowrap w-fit">
+                                Feb 2026 – Present
+                            </span>
+                        </div>
+                        <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm leading-relaxed text-justify">
+                            <li>Supported enterprise risk analysis and monitoring across Subholding and asset portfolios, ensuring alignment with project governance, risk limits, and critical decision-making processes.</li>
+                            <li>Performed data validation and consolidation of key risk metrics using ERMS, supporting structured reporting and project-level risk tracking.</li>
+                            <li>Conducted cross-functional coordination and risk assessments with multiple subsidiaries, including evaluation of operational, financial, HSSE, and project execution risks.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mb-12 ml-8 relative group">
+                    <span class="absolute flex items-center justify-center w-8 h-8 bg-white rounded-full -left-12 ring-4 ring-primary-50 group-hover:ring-primary-100 transition-all border border-primary-200">
+                        <i data-lucide="droplet" class="w-4 h-4 text-primary-600"></i>
+                    </span>
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-4 gap-2">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Project Execution (Undergraduate Intern)</h3>
+                                <p class="text-primary-700 font-semibold">PT PERTAMINA HULU MAHAKAM</p>
+                            </div>
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-gray-100 text-gray-800 whitespace-nowrap w-fit">
+                                Jul 2024 – Aug 2024
+                            </span>
+                        </div>
+                        <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm leading-relaxed text-justify">
+                            <li>Conducted a comprehensive analysis of pipe laying methods and operational factors for swamp and offshore areas in the Tunu region, connecting Well TN-AA337/338 to TN-AA322/323.</li>
+                            <li>Selected and implemented the push-pull method for pipeline installation in swamp areas, addressing challenges related to shallow water depths and varying terrains.</li>
+                            <li>Analyzed tide table data and reviewed alignment sheets to evaluate pipeline elevation profiles and terrain variations, ensuring efficient operational planning.</li>
+                            <li>Collaborated with supervisors and field personnel to implement the push-pull pipe laying method, adhering to project standards and safety protocols.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="mb-12 ml-8 relative group">
+                    <span class="absolute flex items-center justify-center w-8 h-8 bg-white rounded-full -left-12 ring-4 ring-primary-50 group-hover:ring-primary-100 transition-all border border-primary-200">
+                        <i data-lucide="factory" class="w-4 h-4 text-primary-600"></i>
+                    </span>
+                    <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center mb-4 gap-2">
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Production (Undergraduate Intern)</h3>
+                                <p class="text-primary-700 font-semibold">PT WIJAYA KARYA INDUSTRI & KONSTRUKSI</p>
+                            </div>
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-gray-100 text-gray-800 whitespace-nowrap w-fit">
+                                Jan 2024 – Feb 2024
+                            </span>
+                        </div>
+                        <ul class="list-disc list-outside ml-4 space-y-2 text-gray-600 text-sm leading-relaxed text-justify">
+                            <li>Conducted thorough observations of all stages of the steel manufacturing process, including material preparation, fabrication, assembly, and finishing.</li>
+                            <li>Monitored equipment operation, material handling, and workflow to ensure adherence to production schedules, quality standards, and safety protocols.</li>
+                            <li>Collected data from welding engineers, technicians, and production personnel to populate Welding Procedure Specification (WPS) documents.</li>
+                            <li>Assisted in the preparation and documentation of WPS by recording welding parameters, procedural details, and quality control measures.</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-16">
+            
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-8 flex items-center gap-2 border-b border-gray-200 pb-4">
+                    <i data-lucide="graduation-cap" class="text-primary-600"></i> Education
+                </h2>
+                
+                <div class="bg-gray-50 rounded-2xl p-6 md:p-8 border border-gray-100 relative overflow-hidden group hover:shadow-lg transition-shadow">
+                    <div class="absolute top-0 right-0 w-32 h-32 bg-primary-100 rounded-full blur-3xl opacity-50 group-hover:opacity-100 transition-opacity"></div>
+                    <div class="relative z-10">
+                        <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4 gap-2">
+                            <h3 class="text-2xl font-bold text-gray-900">University of Indonesia</h3>
+                            <span class="text-sm font-bold text-primary-600 bg-primary-50 px-3 py-1 rounded-full border border-primary-100">Oct 2021 – Sep 2025</span>
+                        </div>
+                        <p class="text-lg text-gray-800 font-semibold mb-2">Bachelor’s degree, Mechanical Engineering</p>
+                        
+                        <div class="flex items-center gap-2 mb-6">
+                            <i data-lucide="book-open" class="w-4 h-4 text-gray-500"></i>
+                            <p class="text-sm font-bold text-gray-700">GPA: <span class="text-primary-700">3.48 / 4.00</span></p>
+                        </div>
+                        
+                        <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm mb-2">
+                            <p class="text-xs text-primary-600 uppercase tracking-widest font-bold mb-2 flex items-center gap-1">
+                                <i data-lucide="file-text" class="w-3 h-3"></i> Undergraduate Thesis
+                            </p>
+                            <p class="text-sm text-gray-800 font-medium leading-relaxed italic">
+                                "Influence of Speed Variation on Battery Energy Consumption and Power Effectiveness in Electric Motorcycle"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="skills">
+                <h2 class="text-3xl font-bold text-gray-900 mb-8 flex items-center gap-2 border-b border-gray-200 pb-4">
+                    <i data-lucide="wrench" class="text-primary-600"></i> Core Competencies
+                </h2>
+                
+                <div class="mb-8">
+                    <h3 class="text-sm uppercase tracking-wider font-bold text-gray-500 mb-4 flex items-center gap-2">
+                        <i data-lucide="cpu" class="w-4 h-4 text-primary-500"></i> Technical Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-semibold rounded-lg border border-blue-100 shadow-sm">Push-pull pipeline method</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-semibold rounded-lg border border-blue-100 shadow-sm">Terrain & Tide Analysis</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-semibold rounded-lg border border-blue-100 shadow-sm">WPS Documentation</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-semibold rounded-lg border border-blue-100 shadow-sm">Structural Steel Fabrication</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-semibold rounded-lg border border-blue-100 shadow-sm">QA/QC Support</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-semibold rounded-lg border border-blue-100 shadow-sm">P&ID Interpretation</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-semibold rounded-lg border border-blue-100 shadow-sm">Dimensional Verification</span>
+                        <span class="px-3 py-1.5 bg-blue-50 text-blue-700 text-sm font-semibold rounded-lg border border-blue-100 shadow-sm">Alignment Sheets</span>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="text-sm uppercase tracking-wider font-bold text-gray-500 mb-4 flex items-center gap-2">
+                        <i data-lucide="monitor" class="w-4 h-4 text-primary-500"></i> Software & Tools
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 text-sm font-semibold rounded-lg border border-slate-200 flex items-center gap-1"><i data-lucide="box" class="w-4 h-4"></i> Ansys (CFD)</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 text-sm font-semibold rounded-lg border border-slate-200 flex items-center gap-1"><i data-lucide="pen-tool" class="w-4 h-4"></i> Autodesk Inventor</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 text-sm font-semibold rounded-lg border border-slate-200 flex items-center gap-1"><i data-lucide="code" class="w-4 h-4"></i> Python</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 text-sm font-semibold rounded-lg border border-slate-200 flex items-center gap-1"><i data-lucide="file-spreadsheet" class="w-4 h-4"></i> MS Office</span>
+                        <span class="px-3 py-1.5 bg-slate-100 text-slate-800 text-sm font-semibold rounded-lg border border-slate-200 flex items-center gap-1"><i data-lucide="map" class="w-4 h-4"></i> Trimble</span>
+                    </div>
+                </div>
+
+                <div class="mb-8">
+                    <h3 class="text-sm uppercase tracking-wider font-bold text-gray-500 mb-4 flex items-center gap-2">
+                        <i data-lucide="users" class="w-4 h-4 text-primary-500"></i> Soft Skills
+                    </h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-green-50 text-green-700 text-sm font-medium rounded-full border border-green-200">Field Adaptability</span>
+                        <span class="px-3 py-1 bg-green-50 text-green-700 text-sm font-medium rounded-full border border-green-200">Safety-oriented</span>
+                        <span class="px-3 py-1 bg-green-50 text-green-700 text-sm font-medium rounded-full border border-green-200">Analytical Problem Solving</span>
+                        <span class="px-3 py-1 bg-green-50 text-green-700 text-sm font-medium rounded-full border border-green-200">Multidisciplinary Collaboration</span>
+                        <span class="px-3 py-1 bg-green-50 text-green-700 text-sm font-medium rounded-full border border-green-200">Leadership</span>
+                        <span class="px-3 py-1 bg-green-50 text-green-700 text-sm font-medium rounded-full border border-green-200">Technical Communication</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="achievements" class="py-20 bg-gray-900 text-white relative">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-20"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-primary-400 font-bold tracking-wider uppercase text-sm mb-2 block">Portfolio & Credentials</span>
+                <h2 class="text-3xl md:text-4xl font-bold flex items-center justify-center gap-3">
+                    <i data-lucide="award" class="text-primary-500 w-8 h-8"></i> Achievements & Certifications
+                </h2>
+                <p class="mt-4 text-gray-400 max-w-2xl mx-auto text-sm">Click on the certificate images to enlarge and view full details.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 shadow-xl group cursor-pointer hover:-translate-y-2 transition-transform duration-300 flex flex-col" onclick="openModal('image_da3f27.jpg', 'SNTTM XXIII - 2025 Presenter Certificate')">
+                    <div class="relative h-48 sm:h-56 overflow-hidden bg-white">
+                        <img src="image_da3f27.jpg" alt="SNTTM Certificate" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <i data-lucide="zoom-in" class="text-white w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2 text-primary-400">
+                                <i data-lucide="mic" class="w-4 h-4"></i>
+                                <span class="text-xs font-bold uppercase tracking-wider">Presenter</span>
+                            </div>
+                            <h3 class="font-bold text-lg leading-tight mb-2">23rd National Seminar on Mechanical Engineering (SNTTM)</h3>
+                            <p class="text-sm text-gray-400 line-clamp-2" title="Paper: Influence of Speed Variation on Battery Energy Consumption and Power Effectiveness in Electric Motorcycle">
+                                Paper: Influence of Speed Variation on Battery Energy Consumption...
+                            </p>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-4 font-semibold">Year 2025</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 shadow-xl group cursor-pointer hover:-translate-y-2 transition-transform duration-300 flex flex-col" onclick="openModal('image_da3f21.jpg', 'Top 5 Finalist - Mechanical Engineering Design Project Competition')">
+                    <div class="relative h-48 sm:h-56 overflow-hidden bg-gray-900">
+                        <img src="image_da3f21.jpg" alt="Top 5 Finalist" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <i data-lucide="zoom-in" class="text-white w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2 text-yellow-400">
+                                <i data-lucide="trophy" class="w-4 h-4"></i>
+                                <span class="text-xs font-bold uppercase tracking-wider">Award</span>
+                            </div>
+                            <h3 class="font-bold text-lg leading-tight mb-2">Top 5 Finalist</h3>
+                            <p class="text-sm text-gray-400">
+                                Mechanical Engineering Design Project Competition, University of Indonesia
+                            </p>
+                        </div>
+                        <p class="text-xs text-gray-500 mt-4 font-semibold">Year 2024</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 shadow-xl group cursor-pointer hover:-translate-y-2 transition-transform duration-300 flex flex-col" onclick="openModal('image_da3f07.jpg', 'Basic Ansys Certification')">
+                    <div class="relative h-48 sm:h-56 overflow-hidden bg-white">
+                        <img src="image_da3f07.jpg" alt="Ansys Certificate" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <i data-lucide="zoom-in" class="text-white w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2 text-green-400">
+                                <i data-lucide="file-check-2" class="w-4 h-4"></i>
+                                <span class="text-xs font-bold uppercase tracking-wider">License & Certification</span>
+                            </div>
+                            <h3 class="font-bold text-lg leading-tight mb-2">Basic Ansys Certification</h3>
+                            <p class="text-sm text-gray-400">
+                                Proof of completion and basic competency in using Ansys simulation software (CFD/FEA).
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 shadow-xl group cursor-pointer hover:-translate-y-2 transition-transform duration-300 flex flex-col" onclick="openModal('image_da3f01.jpg', 'Corporate Life Saving Rules (CLSR) - PT Pertamina Hulu Mahakam')">
+                    <div class="relative h-48 sm:h-56 overflow-hidden bg-white">
+                        <img src="image_da3f01.jpg" alt="CLSR Certificate" class="w-full h-full object-cover object-center group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <i data-lucide="zoom-in" class="text-white w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2 text-green-400">
+                                <i data-lucide="shield" class="w-4 h-4"></i>
+                                <span class="text-xs font-bold uppercase tracking-wider">HSE / OSH Training</span>
+                            </div>
+                            <h3 class="font-bold text-lg leading-tight mb-2">CLSR Training Program</h3>
+                            <p class="text-sm text-gray-400">
+                                Corporate Life Saving Rules (CLSR) organized by PT Pertamina Hulu Mahakam.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gray-800 rounded-xl overflow-hidden border border-gray-700 shadow-xl group cursor-pointer hover:-translate-y-2 transition-transform duration-300 flex flex-col" onclick="openModal('image_da3ee6.png', 'TOEIC Prediction Test Result')">
+                    <div class="relative h-48 sm:h-56 overflow-hidden bg-white">
+                        <img src="image_da3ee6.png" alt="TOEIC Result" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-500">
+                        <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <i data-lucide="zoom-in" class="text-white w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <div class="p-5 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-2 mb-2 text-blue-400">
+                                <i data-lucide="languages" class="w-4 h-4"></i>
+                                <span class="text-xs font-bold uppercase tracking-wider">Language Proficiency</span>
+                            </div>
+                            <h3 class="font-bold text-lg leading-tight mb-2">TOEIC Prediction</h3>
+                            <p class="text-sm text-gray-400">
+                                Certificate of English proficiency prediction test result.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="organization" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-gray-900 mb-12 text-center flex items-center justify-center gap-2">
+                <i data-lucide="users" class="text-primary-600"></i> Organization & Leadership Experience
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-lg transition-all hover:-translate-y-1">
+                    <div class="text-xs font-bold text-primary-600 mb-2 bg-primary-50 inline-block px-2 py-1 rounded">2022 – 2023</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1 leading-tight">Ikatan Mahasiswa Mesin FTUI</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-4 flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-gray-400"></i> Staff of Finance Division</p>
+                    <p class="text-sm text-gray-500 leading-relaxed text-justify">
+                        Delivered 30 million in sales profit over one year. Developed products, drove sales innovations, conducted market research, and managed cash flow across 12 departments.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-lg transition-all hover:-translate-y-1">
+                    <div class="text-xs font-bold text-primary-600 mb-2 bg-primary-50 inline-block px-2 py-1 rounded">2023</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1 leading-tight">PSB Ganjil – Dept. Teknik Mesin</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-4 flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-gray-400"></i> Deputy Head of Funding</p>
+                    <p class="text-sm text-gray-500 leading-relaxed text-justify">
+                        Provided guidance and oversight to the fundraising team, partnered with the Head of Funding to improve effectiveness, identified funding sources, and coordinated with merchandise teams.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-lg transition-all hover:-translate-y-1">
+                    <div class="text-xs font-bold text-primary-600 mb-2 bg-primary-50 inline-block px-2 py-1 rounded">2022</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1 leading-tight">UI SDGs Summit – BEM UI</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-4 flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-gray-400"></i> Vice Coordinator of Marketing</p>
+                    <p class="text-sm text-gray-500 leading-relaxed text-justify">
+                        Crafted content with influential figures via IG, increasing followers by 1,200+. Initiated media partner collaborations with 25+ institutions.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-lg transition-all hover:-translate-y-1">
+                    <div class="text-xs font-bold text-primary-600 mb-2 bg-primary-50 inline-block px-2 py-1 rounded">2022 – 2023</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1 leading-tight">Society of Manufacturing Engineering UI SC</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-4 flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-gray-400"></i> Staff of Public Relations</p>
+                    <p class="text-sm text-gray-500 leading-relaxed text-justify">
+                        Drove institutional branding and stakeholder engagement; sourced potential partners/sponsors aligned with organizational goals.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-lg transition-all hover:-translate-y-1">
+                    <div class="text-xs font-bold text-primary-600 mb-2 bg-primary-50 inline-block px-2 py-1 rounded">2022</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1 leading-tight">Arjuna Teknik UI</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-4 flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-gray-400"></i> Head of Event Division</p>
+                    <p class="text-sm text-gray-500 leading-relaxed text-justify">
+                        Planned and executed a contingent appreciation event by overseeing venue selection, budget management, and logistics. Successful program attended by 300+ participants.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-lg transition-all hover:-translate-y-1">
+                    <div class="text-xs font-bold text-primary-600 mb-2 bg-primary-50 inline-block px-2 py-1 rounded">2022</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1 leading-tight">PSB Genap – Dept. Teknik Mesin</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-4 flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-gray-400"></i> Person in Charge of Funding</p>
+                    <p class="text-sm text-gray-500 leading-relaxed text-justify">
+                        Managed F&B and merchandise sales strategies, targets, and marketing plans for event participants, maintaining effective team communication.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-lg transition-all hover:-translate-y-1">
+                    <div class="text-xs font-bold text-primary-600 mb-2 bg-primary-50 inline-block px-2 py-1 rounded">2022</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1 leading-tight">Freshmen Fair – BEM FTUI</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-4 flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-gray-400"></i> Staff of Publication Division</p>
+                    <p class="text-sm text-gray-500 leading-relaxed text-justify">
+                        Coordinated with illustrators and photographers to execute publication schedules and produce engaging broadcast materials.
+                    </p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border border-gray-200 hover:shadow-lg transition-all hover:-translate-y-1">
+                    <div class="text-xs font-bold text-primary-600 mb-2 bg-primary-50 inline-block px-2 py-1 rounded">2021</div>
+                    <h3 class="text-lg font-bold text-gray-900 mb-1 leading-tight">PSB Ganjil – Dept. Teknik Mesin</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-4 flex items-center gap-2"><i data-lucide="briefcase" class="w-4 h-4 text-gray-400"></i> Staff of Finance Division</p>
+                    <p class="text-sm text-gray-500 leading-relaxed text-justify">
+                        Managed committee expenses, reimbursements, and vendor payments, resolving outstanding balances promptly to resolve outstanding balances.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <div class="font-bold text-2xl tracking-tight mb-2">
+                    MA<span class="text-primary-500">BS</span>.
+                </div>
+                <p class="text-gray-400 text-sm">Mechanical Engineer & Project Coordinator</p>
+            </div>
+            <div class="flex gap-6">
+                <a href="mailto:vito.bintang31@gmail.com" class="text-gray-400 hover:text-white transition-colors bg-gray-800 p-3 rounded-full hover:bg-primary-600">
+                    <i data-lucide="mail" class="w-5 h-5"></i>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-white transition-colors bg-gray-800 p-3 rounded-full hover:bg-primary-600">
+                    <i data-lucide="linkedin" class="w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-8 pt-8 border-t border-gray-800 text-center text-gray-500 text-sm">
+            &copy; 2026 Muhammad Alvito Bintang Safero. All rights reserved.
+        </div>
+    </footer>
+
+    <div id="image-modal" class="fixed inset-0 z-[100] hidden bg-black/95 flex items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300 backdrop-blur-sm">
+        <button onclick="closeModal()" class="absolute top-4 right-4 sm:top-6 sm:right-6 text-gray-300 hover:text-white bg-white/10 hover:bg-white/20 p-2 rounded-full transition-colors z-10 focus:outline-none">
+            <i data-lucide="x" class="w-6 h-6"></i>
+        </button>
+        
+        <div class="max-w-5xl w-full flex flex-col items-center relative transform scale-95 transition-transform duration-300" id="modal-content">
+            <img id="modal-image" src="" alt="Preview" class="max-h-[80vh] w-auto mx-auto object-contain rounded shadow-2xl">
+            <p id="modal-title" class="text-white mt-4 text-center font-medium text-lg sm:text-xl px-4"></p>
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+
+        // Navbar blur/shadow effect on scroll
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                navbar.classList.add('shadow-md');
+            } else {
+                navbar.classList.remove('shadow-md');
+            }
+        });
+
+        // --- IMAGE LIGHTBOX / MODAL LOGIC ---
+        const modal = document.getElementById('image-modal');
+        const modalImg = document.getElementById('modal-image');
+        const modalTitle = document.getElementById('modal-title');
+        const modalContent = document.getElementById('modal-content');
+
+        function openModal(imgSrc, titleText) {
+            modalImg.src = imgSrc;
+            modalTitle.textContent = titleText;
+            
+            modal.classList.remove('hidden');
+            // Slight delay to trigger CSS opacity/scale transitions
+            setTimeout(() => {
+                modal.classList.remove('opacity-0');
+                modalContent.classList.remove('scale-95');
+                document.body.classList.add('modal-open'); // prevent background scrolling
+            }, 10);
+        }
+
+        function closeModal() {
+            modal.classList.add('opacity-0');
+            modalContent.classList.add('scale-95');
+            document.body.classList.remove('modal-open');
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modalImg.src = ''; // reset image
+            }, 300); // duration matches CSS transition (300ms)
+        }
+
+        // Close modal if user clicks on the dark background area
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Close modal if user presses the 'Escape' key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
